@@ -1,0 +1,353 @@
+:root {
+  --primary-hue: 0; /* Threat Red */
+  --primary: hsl(var(--primary-hue), 75%, 50%);
+  --primary-hover: hsl(var(--primary-hue), 75%, 40%);
+  --primary-light: hsl(var(--primary-hue), 85%, 96%);
+  
+  /* Mirror Safe Bank blue theme variable name to easily mock the form inputs */
+  --safe-blue: hsl(220, 90%, 56%);
+  
+  --warning: hsl(35, 90%, 50%);
+  --warning-light: hsl(35, 90%, 96%);
+  --success: hsl(145, 63%, 42%);
+  --success-light: hsl(145, 75%, 96%);
+  --danger: hsl(0, 75%, 50%);
+  --danger-light: hsl(0, 75%, 96%);
+  --background: radial-gradient(circle at 10% 20%, hsl(0, 10%, 98%) 0%, hsl(0, 10%, 94%) 90%);
+  --card-bg: hsl(0, 0%, 100%);
+  --text-main: hsl(0, 10%, 15%);
+  --text-muted: hsl(0, 5%, 45%);
+  --border: hsl(0, 10%, 88%);
+  --shadow: 0 10px 30px -10px rgba(100, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-hover: 0 20px 40px -15px rgba(100, 0, 0, 0.15), 0 1px 5px rgba(0, 0, 0, 0.03);
+  --radius: 14px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 100%;
+  padding: 35px 30px;
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, var(--primary), var(--warning));
+}
+
+.warning-card {
+  border: 2.5px solid var(--warning);
+}
+
+.warning-card::before {
+  background: linear-gradient(90deg, var(--warning), var(--primary));
+}
+
+h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--text-muted);
+  text-align: center;
+  font-size: 14.5px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.urgent-banner {
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13.5px;
+  border: 1px solid hsla(var(--primary-hue), 75%, 90%, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+  padding-left: 2px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14.5px;
+  outline: none;
+  background-color: hsl(0, 5%, 99%);
+  color: var(--text-main);
+  transition: var(--transition);
+}
+
+/* Make inputs change highlight to blue like Safe Bank, to fool users */
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: var(--safe-blue);
+  background-color: var(--card-bg);
+  box-shadow: 0 0 0 4px hsl(220, 90%, 94%);
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: var(--safe-blue); /* Styled like safe bank to mirror */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+button:hover {
+  background: hsl(220, 90%, 46%);
+  transform: translateY(-1px);
+}
+
+.red-flags {
+  margin-top: 25px;
+  background: var(--warning-light);
+  border: 1px solid hsl(35, 90%, 88%);
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.red-flags h3 {
+  font-family: 'Outfit', sans-serif;
+  color: hsl(35, 90%, 30%);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.red-flags ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.red-flags li {
+  font-size: 13.5px;
+  color: hsl(35, 90%, 25%);
+  position: relative;
+  padding-left: 0;
+  line-height: 1.4;
+}
+
+a {
+  color: var(--safe-blue);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.awareness-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-primary-link {
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+  padding: 12px;
+  background: var(--safe-blue);
+  color: white !important;
+  border-radius: 8px;
+  font-weight: 600;
+  font-family: 'Outfit', sans-serif;
+}
+
+.btn-primary-link:hover {
+  background: hsl(220, 90%, 46%);
+  text-decoration: none;
+}
+
+/* Table Style for Side-by-Side */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+th {
+  background-color: hsl(210, 20%, 93%);
+  color: var(--text-main);
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 2px solid var(--border);
+}
+
+td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  line-height: 1.4;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.legit-td {
+  background-color: hsla(145, 63%, 42%, 0.05);
+  color: hsl(145, 63%, 25%);
+  font-weight: 500;
+}
+
+.phish-td {
+  background-color: hsla(0, 75%, 50%, 0.05);
+  color: hsl(0, 75%, 35%);
+  font-weight: 500;
+}
+
+/* Warnings and Educational pointers */
+.warning-icon {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.warning-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0 30px 0;
+  text-align: left;
+}
+
+.warning-list li {
+  background: hsl(0, 0%, 97%);
+  border-left: 4px solid var(--primary);
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+.warning-list strong {
+  display: block;
+  font-size: 14.5px;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.warning-list span {
+  font-size: 13.5px;
+  color: var(--text-muted);
+}

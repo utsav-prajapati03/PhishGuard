@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Bank - Secure Login Portal</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h1><i class="fa-solid fa-building-columns" style="color: var(--primary);"></i> Safe Bank</h1>
+    <div class="secure-text">
+      <i class="fa-solid fa-shield-halved"></i> Official Secure Banking Portal
+    </div>
+
+    <form action="/login" method="POST">
+      <div class="input-group">
+        <label for="username">Customer Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter username"
+          required
+          autocomplete="username"
+        >
+      </div>
+
+      <div class="input-group">
+        <label for="password">Security Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter password"
+          required
+          autocomplete="current-password"
+        >
+      </div>
+
+      <div class="form-actions">
+        <label class="checkbox-container">
+          <input type="checkbox" onclick="togglePassword()">
+          Show Password
+        </label>
+
+        <label class="checkbox-container">
+          <input type="checkbox" name="remember">
+          Remember Me
+        </label>
+      </div>
+
+      <button type="submit">
+        Secure Login
+      </button>
+    </form>
+
+    <a href="/security-tips" class="security-link">
+      <i class="fa-solid fa-circle-info"></i> View Security & Phishing Safety Tips
+    </a>
+
+    <div class="demo-box">
+      <strong>Demo Credentials</strong><br>
+      Username: <code>pujan</code><br>
+      Password: <code>123456</code>
+    </div>
+  </div>
+</div>
+
+<script src="/js/login.js"></script>
+</body>
+</html>

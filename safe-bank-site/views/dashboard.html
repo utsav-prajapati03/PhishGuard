@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Bank - Customer Dashboard</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h1>Welcome, Pujan <i class="fa-regular fa-face-smile"></i></h1>
+    <p>Session active. Last logged in: Today</p>
+
+    <div class="account-box">
+      <h3>Account Balance</h3>
+      <h2>₹ 50,000.00</h2>
+    </div>
+
+    <div class="account-box">
+      <h3>Recent Transactions</h3>
+      <ul class="tx-list">
+        <li class="tx-item">
+          <span class="tx-desc">Amazon India Payment</span>
+          <span class="tx-amount neg">- ₹1,200.00</span>
+        </li>
+        <li class="tx-item">
+          <span class="tx-desc">Netflix Subscription</span>
+          <span class="tx-amount neg">- ₹649.00</span>
+        </li>
+        <li class="tx-item">
+          <span class="tx-desc">UPI Transfer Received</span>
+          <span class="tx-amount pos">+ ₹5,000.00</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Dummy Transfer Section for project depth -->
+    <div class="account-box" style="margin-top: 15px;">
+      <h3>Transfer Funds (Demo Only)</h3>
+      <form onsubmit="event.preventDefault(); alert('Demo money transfer requested securely! In a live app, this requests 2FA.');" style="gap: 10px; margin-top: 5px;">
+        <input type="text" placeholder="Recipient Account No" required style="padding: 8px 12px; font-size: 13px;">
+        <input type="text" placeholder="Amount (INR)" required style="padding: 8px 12px; font-size: 13px;">
+        <button type="submit" style="padding: 8px; font-size: 13px; margin-top: 0; background: var(--success);">
+          <i class="fa-solid fa-money-bill-transfer"></i> Transfer Fund
+        </button>
+      </form>
+    </div>
+
+    <a href="/" class="logout-btn">
+      <i class="fa-solid fa-right-from-bracket"></i> Logout Securely
+    </a>
+  </div>
+</div>
+
+</body>
+</html>

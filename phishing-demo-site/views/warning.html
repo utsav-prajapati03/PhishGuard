@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Simulation Warning</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <div class="card warning-card">
+    <div class="warning-icon"><i class="fa-solid fa-triangle-exclamation" style="color: var(--warning);"></i></div>
+    <h1>Phishing Detected!</h1>
+    <p>This was an educational simulation. If this were a real attack, your credentials would have been stolen by hackers.</p>
+
+    <div class="urgent-banner" style="background-color: var(--warning-light); color: hsl(35, 90%, 30%); border-color: hsl(35, 90%, 80%); animation: none;">
+      <i class="fa-solid fa-shield-halved"></i> Rest assured: No credentials were saved or transmitted.
+    </div>
+
+    <h2>Phishing Tactics Used on the Previous Page</h2>
+    <ul class="warning-list">
+      <li>
+        <strong>Urgent and Threatening Language</strong>
+        <span>Cybercriminals use emotional leverage ("suspension in 24 hours") so you bypass critical thinking and act on impulse.</span>
+      </li>
+      <li>
+        <strong>Credential harvesting in non-secure pathways</strong>
+        <span>Legitimate institutions do not randomly text/email redirect links requiring immediate login credentials verification.</span>
+      </li>
+      <li>
+        <strong>Suspicious or Misaligned URLs</strong>
+        <span>Always inspect the browser's address bar. This simulated site runs on a different port/address than the safe system (e.g. 4000 vs 3000).</span>
+      </li>
+      <li>
+        <strong>Generic or Copied Branding</strong>
+        <span>Phishing templates clone the style of target companies. Never trust aesthetics alone.</span>
+      </li>
+    </ul>
+
+    <a href="/awareness" class="btn-primary-link">
+      <i class="fa-solid fa-table-list"></i> View Side-by-Side Comparison
+    </a>
+  </div>
+</div>
+
+</body>
+</html>

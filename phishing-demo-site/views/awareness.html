@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Awareness Guide</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <div class="card" style="max-width: 600px;">
+    <h1><i class="fa-solid fa-graduation-cap" style="color: var(--safe-blue);"></i> Educational Guide</h1>
+    <p>Compare the key features of legitimate services against malicious duplicates.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Indicator</th>
+          <th>Legitimate Website</th>
+          <th>Suspicious / Fake Website</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>HTTPS Connection</strong></td>
+          <td class="legit-td">Enabled (<code>https://</code>) with encrypted tunnels.</td>
+          <td class="phish-td">Often Missing (<code>http://</code>) or self-signed.</td>
+        </tr>
+        <tr>
+          <td><strong>Domain Structure</strong></td>
+          <td class="legit-td">Clean, exact brand domain (e.g. <code>safebank.com</code>).</td>
+          <td class="phish-td">Misspelled or complex subdomains (e.g. <code>safe-bank.verification-portal.com</code>).</td>
+        </tr>
+        <tr>
+          <td><strong>Messaging Pitch</strong></td>
+          <td class="legit-td">Professional, non-coercive advisory notices.</td>
+          <td class="phish-td">Extreme artificial urgency (threat of locks or legal action).</td>
+        </tr>
+        <tr>
+          <td><strong>Credentials Flow</strong></td>
+          <td class="legit-td">Access requested only through verified secure portals.</td>
+          <td class="phish-td">Aggressively requests instant password updates via links.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="red-flags" style="background-color: var(--success-light); border-color: hsl(145, 63%, 80%);">
+      <h3 style="color: hsl(145, 63%, 25%);"><i class="fa-solid fa-shield-halved" style="color: hsl(145, 63%, 25%);"></i> Cybersecurity Best Practices</h3>
+      <ul style="list-style: none; padding-left: 0;">
+        <li style="color: hsl(145, 63%, 20%); padding-left: 20px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--success);"><i class="fa-solid fa-circle-check"></i></span><strong>Check the Address bar:</strong> Always inspect spelling character by character.
+        </li>
+        <li style="color: hsl(145, 63%, 20%); padding-left: 20px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--success);"><i class="fa-solid fa-circle-check"></i></span><strong>Do not click SMS/Email Links:</strong> Search for the official page manually instead.
+        </li>
+        <li style="color: hsl(145, 63%, 20%); padding-left: 20px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--success);"><i class="fa-solid fa-circle-check"></i></span><strong>Use Multi-Factor Authentication (MFA):</strong> Adds secondary barriers to passwords.
+        </li>
+        <li style="color: hsl(145, 63%, 20%); padding-left: 20px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--success);"><i class="fa-solid fa-circle-check"></i></span><strong>Deploy Detector Extensions:</strong> Defensive filters flag non-conforming parameters automatically.
+        </li>
+      </ul>
+    </div>
+
+    <a href="/" class="btn-primary-link" style="margin-top: 20px;">
+      <i class="fa-solid fa-arrow-left"></i> Return to Simulation Login
+    </a>
+  </div>
+</div>
+
+</body>
+</html>

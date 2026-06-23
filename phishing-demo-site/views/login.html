@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safe Bank - Secure Login Portal</title> <!-- Titled similarly to trick user -->
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <div class="urgent-banner">
+      <i class="fa-solid fa-triangle-exclamation"></i> SECURITY ALERT: Your account will be locked within 24 hours.
+    </div>
+
+    <h1><i class="fa-solid fa-building-columns" style="color: var(--safe-blue);"></i> Safe Bank</h1>
+    <p>Please enter your credentials to complete immediate verification and maintain account status.</p>
+
+    <!-- Submits to simulate route -->
+    <form action="/simulate" method="POST">
+      <div class="input-group">
+        <label for="username">Customer Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter username"
+          required
+        >
+      </div>
+
+      <div class="input-group">
+        <label for="password">Security Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Enter password"
+          required
+        >
+      </div>
+
+      <button type="submit">
+        Verify Immediately
+      </button>
+    </form>
+
+    <div class="red-flags">
+      <h3><i class="fa-solid fa-triangle-exclamation"></i> Educational Red Flags on this Page</h3>
+      <ul>
+        <li>
+          <strong><i class="fa-solid fa-flag" style="color: hsl(35, 90%, 35%);"></i> Creates Artificial Urgency:</strong> Threatens suspension ("account locked in 24 hours") to induce panic.
+        </li>
+        <li>
+          <strong><i class="fa-solid fa-flag" style="color: hsl(35, 90%, 35%);"></i> Demands Action:</strong> Presses you to input sensitive information immediately.
+        </li>
+        <li>
+          <strong><i class="fa-solid fa-flag" style="color: hsl(35, 90%, 35%);"></i> Unverified URL Context:</strong> Notice the URL in the address bar (it runs on Port 4000 rather than Port 3000, simulating domain mismatch).
+        </li>
+        <li>
+          <strong><i class="fa-solid fa-flag" style="color: hsl(35, 90%, 35%);"></i> No Security Badges:</strong> Lacks references to verified secure domains or certifications.
+        </li>
+      </ul>
+    </div>
+
+    <a href="/awareness" class="awareness-link">
+      <i class="fa-solid fa-circle-info"></i> Learn How to Identify Phishing Sites
+    </a>
+  </div>
+</div>
+
+<script src="/js/simulation.js"></script>
+</body>
+</html>
